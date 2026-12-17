@@ -24,4 +24,4 @@ Ferramentas
 
 Contato
 
-https://www.linkedin.com/in/eng-neto/)
+https://www.linkedin.com/in/eng-neto/
