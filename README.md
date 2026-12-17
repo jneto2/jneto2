@@ -1,16 +1,27 @@
-## Hi there 👋
+👨‍💻 Neto
 
-<!--
-**jneto2/jneto2** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Analista de Infraestrutura de TI
 
-Here are some ideas to get you started:
+Analista de Infraestrutura de TI e estudante de Engenharia de Software, com interesse em desenvolvimento backend, automação e administração de sistemas.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+O que faço
+
+Administração de servidores Windows e Active Directory
+
+Gerenciamento de políticas de grupo (GPO)
+
+Administração de ambientes VMware vSphere
+
+Gerenciamento de firewall com pfSense
+
+Suporte técnico N2 e N3
+
+Estudando desenvolvimento backend com Python e SQL
+
+Ferramentas
+
+<img src="https://skillicons.dev/icons?i=python,mysql,git,github,linux,windows" />
+
+Contato
+
+https://www.linkedin.com/in/eng-neto/)
